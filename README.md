@@ -21,7 +21,7 @@ Built with **Next.js 16**, **Tailwind CSS**, and **Cosmic** as the headless CMS 
 
 Want to create your own version of this project with all the content and structure? Clone this Cosmic bucket and code repository to get started instantly:
 
-[![Clone this Project](https://img.shields.io/badge/Clone%20this%20Project-29abe2?style=for-the-badge&logo=cosmic&logoColor=white)](https://app.cosmicjs.com/projects/new?clone_bucket=6a32694acb5ebdc34732fb2e&clone_repository=6a326a88cb5ebdc34732fb67)
+[![Clone this Project](https://img.shields.io/badge/Clone%20this%20Project-29abe2?style=for-the-badge&logo=cosmic&logoColor=white)](https://app.cosmicjs.com/projects/new?clone_bucket=6b0af0547bdc723ba6348a47&clone_repository=6a326a88cb5ebdc34732fb67)
 
 ## Prompts
 
